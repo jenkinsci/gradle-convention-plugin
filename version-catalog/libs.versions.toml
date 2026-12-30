@@ -39,7 +39,7 @@ jacoco = "0.8.16"
 pmd = "7.30.0"
 codenarc = "4.0.0"
 node-gradle = "7.1.0"
-cpd = "3.5"
+cpd = "4.0"
 palantir-java = "2.103.0"
 
 # Testing
